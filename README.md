@@ -10,6 +10,17 @@
 
 ### 工作流程
 
+<p align="center">
+  <a href="./docs/images/workflow-feedback-loop-v1.1.png"><img src="./docs/images/workflow-feedback-loop-v1.1.png" width="480" alt="多模态认知 V1.1：依据信息缺口选择媒介，通过行动、反馈、验收与调整形成闭环"></a>
+</p>
+
+<details>
+<summary>展开查看：Skill 运行机制详图</summary>
+
+![多模态认知 Skill 运行机制：从现实输入到多模态反馈与持续迭代](./docs/images/workflow-mechanism.png)
+
+</details>
+
 ```mermaid
 flowchart TD
     A["用户说明目标，提供已有的现场信息"] --> B["AI 判断现实条件，给出步骤、预期结果和验收标准"]
