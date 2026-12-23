@@ -1,25 +1,21 @@
-# 从理解到判断 · 四个认知与学习 Skill
+# 知识怎样变成可靠的判断？
 
-你可以直接从遇到困难的地方开始。下面用同一个追击场景，展示四种用法。
+**理解**让你说清为什么，**实践**让你自己做出来，**内化**让你在需要时想得起来，**校准**让你发现什么时候该改。
 
-| 我的困惑 | 打开 Skill | 流程图 | 可以直接这样问 |
-|---|---|---|---|
-| 看不懂 | [多模态认知](./SKILL.md) | [查看步骤](./assets/workflow.svg) | 用一个故事讲清什么是诱敌深入。 |
-| 做不到 | [实践学习](./skills/learn-by-practice/SKILL.md) | [查看步骤](./skills/learn-by-practice/assets/workflow.svg) | 给我一道追击题，先让我选，别公布答案。 |
-| 用时想不起来 | [概念转化为直觉](./skills/concept-to-intuition/SKILL.md) | [查看步骤](./skills/concept-to-intuition/assets/workflow.svg) | 把追击时机变成一条有例外的判断规则。 |
-| 不知道判断对不对 | [认知校准](./skills/cognitive-calibration/SKILL.md) | [查看步骤](./skills/cognitive-calibration/assets/workflow.svg) | 这波我跟进去赢了，能说明判断正确吗？ |
+![理解、实践、内化、校准的思维导图](./docs/images/overview.svg)
 
-![从理解、练习、形成直觉到校准判断的四个入口](./docs/images/overview.svg)
+## 我卡在哪里？
 
-## 怎样接着上一步做
+| 遇到的困难 | 选用哪个 Skill | 核心问题 |
+|---|---|---|
+| 看不懂 | [多模态认知](./SKILL.md) | [怎样看清事物之间的关系？](./assets/workflow.svg) |
+| 懂了却做不到 | [实践学习](./skills/learn-by-practice/SKILL.md) | [怎样脱离提示独立完成？](./skills/learn-by-practice/assets/workflow.svg) |
+| 实际遇到时想不起来 | [概念转化为直觉](./skills/concept-to-intuition/SKILL.md) | [看到什么信号就该用？](./skills/concept-to-intuition/assets/workflow.svg) |
+| 做成了一次，拿不准是否可靠 | [认知校准](./skills/cognitive-calibration/SKILL.md) | [什么证据会让我改变判断？](./skills/cognitive-calibration/assets/workflow.svg) |
 
-假设你已经知道什么是诱敌深入，却在队友追人时总忘记看地图。先从实践学习开始，在回放暂停时做一次选择。接着用概念转化为直觉，找出当时能看见的信号。等你带回结果，再用认知校准检查这条经验。
-
-可以把下面这行带到下一轮。没有事前预测就留空，事后回忆单独标明。
+四个入口可以单独使用。换对话时，如需继续练习或复盘，带上已有的记录即可。
 
 > 目标｜信号与例外｜事前预测｜实际反馈｜下一步
-
-如果你只想复盘，直接发当时的画面和判断即可。四个 Skill 都可以独立使用，切换对话时请带上需要沿用的记录。
 
 ## 如何使用这些文件
 
@@ -45,7 +41,7 @@
 ## 运行机制
 
 <p align="center">
-  <img src="./assets/workflow.svg" width="760" alt="多模态认知 V1.3 运行机制：从现实输入、认知策略与媒介选择，到行动、反馈验收和持续修正">
+  <img src="./assets/workflow.svg" width="760" alt="多模态认知思维导图">
 </p>
 
 ## 工作流程
