@@ -1,6 +1,35 @@
-# 多模态认知 · Multimodal Cognition
+# 从理解到判断 · 四个认知与学习 Skill
 
-**当前版本：V1.2**
+你可以直接从遇到困难的地方开始。下面用同一个追击场景，展示四种用法。
+
+| 我的困惑 | 打开 Skill | 流程图 | 可以直接这样问 |
+|---|---|---|---|
+| 看不懂 | [多模态认知](./SKILL.md) | [查看步骤](./assets/workflow.svg) | 用一个故事讲清什么是诱敌深入。 |
+| 做不到 | [实践学习](./skills/learn-by-practice/SKILL.md) | [查看步骤](./skills/learn-by-practice/assets/workflow.svg) | 给我一道追击题，先让我选，别公布答案。 |
+| 用时想不起来 | [概念转化为直觉](./skills/concept-to-intuition/SKILL.md) | [查看步骤](./skills/concept-to-intuition/assets/workflow.svg) | 把追击时机变成一条有例外的判断规则。 |
+| 不知道判断对不对 | [认知校准](./skills/cognitive-calibration/SKILL.md) | [查看步骤](./skills/cognitive-calibration/assets/workflow.svg) | 这波我跟进去赢了，能说明判断正确吗？ |
+
+![从理解、练习、形成直觉到校准判断的四个入口](./docs/images/overview.svg)
+
+## 怎样接着上一步做
+
+假设你已经知道什么是诱敌深入，却在队友追人时总忘记看地图。先从实践学习开始，在回放暂停时做一次选择。接着用概念转化为直觉，找出当时能看见的信号。等你带回结果，再用认知校准检查这条经验。
+
+可以把下面这行带到下一轮。没有事前预测就留空，事后回忆单独标明。
+
+> 目标｜信号与例外｜事前预测｜实际反馈｜下一步
+
+如果你只想复盘，直接发当时的画面和判断即可。四个 Skill 都可以独立使用，切换对话时请带上需要沿用的记录。
+
+## 如何使用这些文件
+
+多模态认知保留在根目录，其他三个模块分别位于 [skills](./skills)。每个模块都包含一份 SKILL.md 和一张 assets/workflow.svg。单独导入时保留这两个文件的相对位置，每次选择一个模块。只想试用时，也可以将对应的说明复制到对话中。
+
+[四个模块的验收示例](./tests/skill-loops.md) · [更新记录](./CHANGELOG.md)
+
+---
+
+## 多模态认知 V1.3
 
 一个以人的认知需求为中心的 AI Skill。它先判断用户需要怎样理解，再选择认知策略与信息媒介；复杂概念通常优先用寓言建立直觉，现实处境可用相似故事帮助换角度观察，并通过多模态反馈检验现实行动。
 
@@ -16,7 +45,7 @@
 ## 运行机制
 
 <p align="center">
-  <img src="./docs/images/workflow-v1.2.svg" width="760" alt="多模态认知 V1.2 运行机制：从现实输入、认知策略与媒介选择，到行动、反馈验收和持续修正">
+  <img src="./assets/workflow.svg" width="760" alt="多模态认知 V1.3 运行机制：从现实输入、认知策略与媒介选择，到行动、反馈验收和持续修正">
 </p>
 
 ## 工作流程
@@ -71,4 +100,4 @@ AI 必须区分直接观察、用户陈述、推断和未知。照片只能支�
 
 查看 [CHANGELOG.md](./CHANGELOG.md)。
 
-> 注意：将仓库更新到 GitHub 不会自动同步到 ChatGPT 中已经安装的个人 Skill。需要在 ChatGPT 的技能管理界面编辑或重新导入 V1.2。
+GitHub 与个人安装版分别管理，后续修改一处不会自动更新另一处。

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="900" viewBox="0 0 800 900" role="img" aria-labelledby="title desc">
+<title id="title">认知校准</title><desc id="desc">回到选择前，分开当时知道的事和事后才知道的事。比较可行选择，先遮住结局，比较收益、风险和退路。对照实际结果，分清判断与执行，找能推翻解释的证据。复查经验，换个结果，原先的理由还成立吗？。证据支持，暂时保留，继续记录反例。证据不足或矛盾，待验证、限用、暂停或淘汰</desc>
+<rect width="800" height="900" rx="28" fill="#F4F7FA"/><g font-family="system-ui,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<text x="48" y="65" fill="#A64A1E" font-size="38" font-weight="700" text-anchor="start">认知校准</text>
+<text x="48" y="109" fill="#1A2B41" font-size="25" font-weight="400" text-anchor="start">这次经验可靠吗？</text>
+<text x="750" y="63" fill="#A64A1E" font-size="21" font-weight="600" text-anchor="end">模块 04</text>
+<rect x="46" y="140" width="708" height="111" rx="19" fill="white" stroke="#D7E0E9"/><circle cx="105" cy="195" r="33" fill="#A64A1E"/>
+<text x="105" y="204" fill="white" font-size="24" font-weight="700" text-anchor="middle">01</text>
+<text x="165" y="184" fill="#A64A1E" font-size="28" font-weight="700" text-anchor="start">回到选择前</text>
+<text x="165" y="223" fill="#394E64" font-size="23" font-weight="400" text-anchor="start">分开当时知道的事和事后才知道的事</text><path d="M400 252v23 m-7 -7 7 7 7 -7" stroke="#A64A1E" stroke-width="3" fill="none"/>
+<rect x="46" y="281" width="708" height="111" rx="19" fill="white" stroke="#D7E0E9"/><circle cx="105" cy="336" r="33" fill="#A64A1E"/>
+<text x="105" y="345" fill="white" font-size="24" font-weight="700" text-anchor="middle">02</text>
+<text x="165" y="325" fill="#A64A1E" font-size="28" font-weight="700" text-anchor="start">比较可行选择</text>
+<text x="165" y="364" fill="#394E64" font-size="23" font-weight="400" text-anchor="start">先遮住结局，比较收益、风险和退路</text><path d="M400 393v23 m-7 -7 7 7 7 -7" stroke="#A64A1E" stroke-width="3" fill="none"/>
+<rect x="46" y="422" width="708" height="111" rx="19" fill="white" stroke="#D7E0E9"/><circle cx="105" cy="477" r="33" fill="#A64A1E"/>
+<text x="105" y="486" fill="white" font-size="24" font-weight="700" text-anchor="middle">03</text>
+<text x="165" y="466" fill="#A64A1E" font-size="28" font-weight="700" text-anchor="start">对照实际结果</text>
+<text x="165" y="505" fill="#394E64" font-size="23" font-weight="400" text-anchor="start">分清判断与执行，找能推翻解释的证据</text><path d="M400 534v23 m-7 -7 7 7 7 -7" stroke="#A64A1E" stroke-width="3" fill="none"/>
+<rect x="46" y="563" width="708" height="111" rx="19" fill="white" stroke="#D7E0E9"/><circle cx="105" cy="618" r="33" fill="#A64A1E"/>
+<text x="105" y="627" fill="white" font-size="24" font-weight="700" text-anchor="middle">04</text>
+<text x="165" y="607" fill="#A64A1E" font-size="28" font-weight="700" text-anchor="start">复查经验</text>
+<text x="165" y="646" fill="#394E64" font-size="23" font-weight="400" text-anchor="start">换个结果，原先的理由还成立吗？</text><rect x="46" y="735" width="344" height="125" rx="18" fill="#A64A1E"/>
+<text x="218" y="783" fill="white" font-size="25" font-weight="700" text-anchor="middle">证据支持</text>
+<text x="218" y="826" fill="white" font-size="21" font-weight="400" text-anchor="middle">暂时保留，继续记录反例</text><rect x="410" y="735" width="344" height="125" rx="18" fill="#E1E9F1"/>
+<text x="582" y="783" fill="#A64A1E" font-size="25" font-weight="700" text-anchor="middle">证据不足或矛盾</text>
+<text x="582" y="826" fill="#283D56" font-size="21" font-weight="400" text-anchor="middle">待验证、限用、暂停或淘汰</text><path d="M400 674V700H218V726m-7 -7 7 7 7 -7 M400 700H582V726m-7 -7 7 7 7 -7" fill="none" stroke="#A64A1E" stroke-width="3"/></g></svg>
